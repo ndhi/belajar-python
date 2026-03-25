@@ -1,10 +1,10 @@
 class Pegawai:
-    def __init__(self, nama):
-        self.nama = nama
+    def __init__(self, name):
+        self.name = name
 
-    def sapa(self):
-        print(f"Halo {self.nama}")
+    def sapa(self, lastName):
+        print(f"Halo {self.name} , {lastName}")
 
 
 p1 = Pegawai("Gandhi")
-p1.sapa()
+p1.sapa("sty")
